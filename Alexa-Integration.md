@@ -1,6 +1,6 @@
 You may use this Code in Node-Red to transform a Alexa Devices Message into a Usable Message you can send over MQTT.
 
-`var newMsg;
+```var newMsg;
 if(msg.on){
     newMsg = 
             {"payload":{  
@@ -25,4 +25,5 @@ if(msg.on){
             }}
 }
 
-return newMsg;`
+return newMsg;
+```
