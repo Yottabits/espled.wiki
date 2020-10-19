@@ -39,7 +39,7 @@ This mode should be used for notifictaion. The Controller will store it's curren
 | mode      | changes Mode |  int    |  1    |  1    |
 | color     | defines color in an Red-Green-Blue-WarmWhite-ColdWhite array   | PWM  | 0    | 1023 |
 | duration   | duration of each max and min period | milliseconds | 0 | 4294967295 ~ 49.7d   |
-| length      | number of blinks | int | 0 | ?   |
+| length      | number of blinks (0 means one blink) | int | 0 | ?   |
 | time       | fadeTime from 0 to 1023| int | 0 | 4294967295 ~ 49.7d |
 
 ### Example JSON:
