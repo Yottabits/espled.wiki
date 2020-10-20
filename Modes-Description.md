@@ -121,20 +121,20 @@ This mode realizes a breathing function. This means the whole strip gets dimmed 
 }
 ```
 
-## 7 industrialFlicker
+## 6 industrialFlicker
 ### Description:
 This mode realizes a typical neon light flicker turn on. It works as a statemachine with randomness
 
 ### Parameters:
 | Parameter | Effect | Unit | min. | man. |
 |-----------|--------|------|------|------|
-| mode      | changes Mode |  t    |  7    |  7    |
+| mode      | changes Mode |  t    |  6    |  6    |
 | color     | defines color in an Red-Green-Blue-WarmWhite-ColdWhite array | PWM  | 0    | 1023 |
-| time      | Period of whole "breath" (effected by time Variance) | milliseconds | 0 | 4294967295 ~ 49.7d   |
+| duration  | Change duration of turn on by influencing probability distribution  | None | 0 | 65535 |
 ### Example JSON:
 ``` JSON
 {
-  "mode":7,
+  "mode":6,
   "color":[
       1023,
       0,
