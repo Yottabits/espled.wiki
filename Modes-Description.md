@@ -130,7 +130,7 @@ This mode realizes a typical neon light flicker turn on. It works as a statemach
 |-----------|--------|------|------|------|----------|
 | mode      | changes Mode |  t    |  6    |  6    ||
 | color     | defines color in an Red-Green-Blue-WarmWhite-ColdWhite array | PWM  | 0    | 1023 ||
-| duration  | Change duration of turn on by influencing probability distribution  | None | 0 | 65535 |1000|
+| duration  | Change duration of turn on by influencing probability distribution, high -> longer flickering  | None | 0 | 65535 |43690|
 ### Example JSON:
 ``` JSON
 {
