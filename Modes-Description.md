@@ -126,11 +126,11 @@ This mode realizes a breathing function. This means the whole strip gets dimmed 
 This mode realizes a typical neon light flicker turn on. It works as a statemachine with randomness
 
 ### Parameters:
-| Parameter | Effect | Unit | min. | man. |
-|-----------|--------|------|------|------|
-| mode      | changes Mode |  t    |  6    |  6    |
-| color     | defines color in an Red-Green-Blue-WarmWhite-ColdWhite array | PWM  | 0    | 1023 |
-| duration  | Change duration of turn on by influencing probability distribution  | None | 0 | 65535 |
+| Parameter | Effect | Unit | min. | man. | standard |
+|-----------|--------|------|------|------|----------|
+| mode      | changes Mode |  t    |  6    |  6    ||
+| color     | defines color in an Red-Green-Blue-WarmWhite-ColdWhite array | PWM  | 0    | 1023 ||
+| duration  | Change duration of turn on by influencing probability distribution  | None | 0 | 65535 |1000|
 ### Example JSON:
 ``` JSON
 {
@@ -141,6 +141,7 @@ This mode realizes a typical neon light flicker turn on. It works as a statemach
       0,
       0,
       0
-  ]
+  ],
+  "duration":1000
 }
 ```
