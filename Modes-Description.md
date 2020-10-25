@@ -2,7 +2,7 @@
 
 | Modenumber   |        Name      | Description | used-Arguments-from-Var-Silo|
 |--------------|------------------|-------------|-----------------------------|
-|1|  Fade to color   |  Also used for jumps -> time = 0           | RGBWW-value, Transitiontime |
+|1|[Fade to Color]((#0-fade2color))|  Also used for jumps -> time = 0           | RGBWW-value, Transitiontime |
 |2|  Blink color     |  Stores current State, Fades to color and back - Maybe posibility of selectiong number of blinks | RGBWW-value, Transition time, OnTime, NumOfBlinks |
 |3|Strobe|Strobe selectable color and Freq|RGBWW-value, Freq |
 |4|Sound2LIGHT|adjust brightness according to soundvalue|RGBWW-value, sensivitity |
