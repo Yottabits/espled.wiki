@@ -8,7 +8,7 @@
 |3|[sound2lIGHT](#3-sound2light)|adjust brightness according to volume|RGBWW-value, sensivitity |
 |4|[breathing](#4-Breathing)|Strip turns brighter and darker periodically (some randomness) |RGBWW-value, frequency how often it should "breath"|
 |5|[tempVis](#5-TempVis)|Visualizes Temperatur Value of Temp Sensor - Cold(Blue)<>Normal(Green)<>Hot(Red)||
-|6|[Industrial Turn on](#6-Industrial Turn on)|Blinks in typical industrial style|RGBWW-value|
+|6|[industrialTurnOn](#6-industrialTurnOn)|Blinks in typical industrial style|RGBWW-value|
 |7|---|||
 |100|[wipe](#100-wipe)|Switches to new Color by switching LEDs one by one, start to end|Duration of change|
 |101|[fire](#101-fire)||centerposition|
